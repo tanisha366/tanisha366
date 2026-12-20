@@ -10,7 +10,6 @@
 
 ![BCA CGPA](https://img.shields.io/badge/BCA%20CGPA-8.60%20%2F%2010-5B3FBF?style=flat-square)
 ![Experience](https://img.shields.io/badge/Experience-2%20Internship-7C6CF2?style=flat-square)
-![Live Projects](https://img.shields.io/badge/Live%20Projects-6-2ea44f?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square)
 
 </div>
@@ -131,15 +130,16 @@ A quiz app with automatic score evaluation, question navigation and real-time up
 
 ### `~/experience`
 
-```text
-Front-End Developer Intern — Zigguratss Artwork LLP        Dec 2025 – Apr 2026
-  • Built responsive React interfaces for a live art-selling website
-  • Fixed UI bugs across devices and shipped updates with the team on GitHub
+Full Stack Developer Intern → CodeSoar Technologies (Jan 2026 – Jun 2026)
+   ├─ Smart Roster: Employee scheduling and roster management system
+   └─ CodeSoar ERP: Authentication, settings & clients modules
+        └─ Node.js · Express · TypeScript · Drizzle ORM · PostgreSQL
+        └─ JWT with rotating refresh tokens · Zod validation · RBAC routes
 
-IT Facilitator — Eternal University                        2024 – 2025
-  • Maintained multi-user computer labs and resolved system and network issues
-```
-
+💼 Full Stack Developer Intern → Zigguratss Artwork LLP (Dec 2025 – Apr 2026)
+   └─ Developed frontend features for an art promotion and selling platform
+        └─ Responsive UI · React.js · JavaScript · HTML · CSS
+        └─ Frontend development · API integration · UI optimization
 ---
 
 ### `~/certifications`
