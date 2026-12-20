@@ -127,19 +127,26 @@ A quiz app with automatic score evaluation, question navigation and real-time up
 - **Tech:** `JavaScript` `DOM` `CSS3` `Vercel`
 
 ---
+### 💼 `~/experience`
 
-### `~/experience`
+**Full Stack Developer Intern | CodeSoar Technologies**  
+📅 Jan 2026 – Jun 2026
 
-Full Stack Developer Intern → CodeSoar Technologies (Jan 2026 – Jun 2026)
-   ├─ Smart Roster: Employee scheduling and roster management system
-   └─ CodeSoar ERP: Authentication, settings & clients modules
-        └─ Node.js · Express · TypeScript · Drizzle ORM · PostgreSQL
-        └─ JWT with rotating refresh tokens · Zod validation · RBAC routes
+- **Smart Roster:** Employee scheduling and roster management system.
+- **CodeSoar ERP:** Worked on Authentication, Settings & Clients modules.
+- **Tech Stack:** Node.js · Express.js · TypeScript · Drizzle ORM · PostgreSQL
+- **Security & Validation:** JWT with rotating refresh tokens · Zod validation · RBAC routes.
 
-💼 Full Stack Developer Intern → Zigguratss Artwork LLP (Dec 2025 – Apr 2026)
-   └─ Developed frontend features for an art promotion and selling platform
-        └─ Responsive UI · React.js · JavaScript · HTML · CSS
-        └─ Frontend development · API integration · UI optimization
+---
+
+**Full Stack Developer Intern | Zigguratss Artwork LLP**  
+📅 Dec 2025 – Apr 2026
+
+- Developed frontend features for an art promotion and selling platform.
+- Built responsive and user-friendly interfaces.
+- **Tech Stack:** React.js · JavaScript · HTML · CSS
+- **Skills:** Frontend Development · API Integration · UI Optimization
+
 ---
 
 ### `~/certifications`
