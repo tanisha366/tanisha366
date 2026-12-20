@@ -1,233 +1,172 @@
- <div align="center">
+<div align="center">
 
-# Hi, I'm Tanisha Bhardwaj 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:5B3FBF&height=190&section=header&text=Tanisha%20Bhardwaj&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18" alt="Tanisha Bhardwaj" />
 
-### Full Stack Developer | AI/ML Enthusiast
+<a href="https://github.com/tanisha366">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7C6CF2&center=true&vCenter=true&width=640&lines=Building+and+deploying+live+web+applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;LLM+API+integration+%26+prompt+engineering" alt="Typing SVG" />
+</a>
 
-Building practical web applications, scalable backend systems, and AI-powered solutions.
+<br/>
 
-<p>
-  <a href="https://github.com/tanisha366">
-    <img src="https://img.shields.io/badge/GitHub-tanisha366-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:bhardwajtanisha283@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+![BCA CGPA](https://img.shields.io/badge/BCA%20CGPA-8.60%20%2F%2010-5B3FBF?style=flat-square)
+![Experience](https://img.shields.io/badge/Experience-2%20Internship-7C6CF2?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+### ~/about — A bit about me
 
-I'm a **Full Stack Developer** and BCA student at **Eternal University**, passionate about building modern, responsive, and user-focused applications.
+yaml
+name        : Tanisha Bhardwaj
+role        : Full Stack Developer
+location    : Sirmaur, Himachal Pradesh, India 🇮🇳
+education   : BCA @ Eternal University (CGPA 8.60 / 10) — Expected June 2027
+experience  : 2 Internships(1 year experience)
+focus       : Full-stack web apps · REST APIs · LLM integration · Cloud deployment
+currently   : Learning RAG, FAISS, LangChain, FastAPI, SQL and Docker
+looking_for : Full-time Full Stack / AI Developer role (immediate joiner)
 
-- 🎓 BCA Student | Eternal University
-- 📊 CGPA: 8.60 / 10
-- 💻 Hands-on experience in Full Stack Development
-- 🚀 Interested in scalable applications, backend engineering and AI-powered solutions.
-- 🤖 Exploring Generative AI, RAG, LangChain and Machine Learning.
-- 🎯 Open to Full Stack Developer and AI Developer opportunities.
 
-I enjoy turning ideas into working products — from designing frontend interfaces to developing backend APIs, integrating databases, and deploying applications.
-
----
-
-## 🛠️ Technical Skills
-
-**Frontend Development**
-<br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend Development**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
-
-**Databases & ORM**
-<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-
-**Programming & AI/ML**
-<br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
-
-**Tools & Technologies**
-<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+> 💡 I don't just write code, I *build and deploy* complete products: React frontends, Node/Express REST APIs, MongoDB databases and AI assistants that actually run live.
 
 ---
 
-## 🚀 Featured Projects
+### ~/stack — What I build with
 
-### 🤝 1. CollabSphere — AI-Powered Collaborative Workspace
+<div align="center">
 
-A full-stack collaborative workspace where users can manage notes and code while interacting with an integrated AI assistant.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-- Coco AI Assistant: Explains code and notes, improves documentation and generates README files.
-- Developed frontend and backend with REST API integration.
-- Integrated LLM APIs and prompt engineering.
-- Managed application deployment and debugging.
+</div>
 
-**Tech Stack:** React.js · Vite · Node.js · Express.js · MongoDB Atlas · LLM API
+text
+frontend  → React (Vite) · JavaScript ES6+ · HTML5 · CSS3 · Responsive UI
+backend   → Node.js · Express.js · Flask · RESTful APIs · JSON
+database  → MongoDB Atlas
+ai / ml   → LLM API integration · Prompt engineering · Pandas · NumPy · Jupyter
+tools     → Git · GitHub · Render · Vercel · Debugging · Technical documentation
 
-🔗 [Live Demo](https://collabspher-full-stack-1.onrender.com)
-
----
-
-### 🗓️ 2. Smart Roster — Employee Scheduling System
-
-A roster management application designed for managing employee schedules across multiple brands and operations.
-
-- Monthly roster planning and generation.
-- Schedule validation and conflict detection.
-- Coverage-aware scheduling management.
-- Built and deployed a full-stack application.
-
-**Tech:** Full Stack Development · Web Application · Render
-
-🔗 [Live Demo](https://smart-roaster-full-stack-1.onrender.com)
 
 ---
 
-### ❤️ 3. CardioAI — Heart Disease Prediction
+### ~/projects — Things I've built and shipped
 
-A machine learning application that predicts the likelihood of heart disease using 13 patient health parameters.
+#### 🤝 CollabSphere — AI-Powered Collaborative Workspace
+[*Live Demo*](https://collabspher-full-stack-1.onrender.com)
 
-- Performed data cleaning and preprocessing.
-- Trained and evaluated multiple ML algorithms.
-- Selected Logistic Regression as the best-performing model in the evaluated experiments.
-- Developed a Flask interface for model predictions.
+A full-stack workspace where users manage their notes and code in one place and get help from a built-in AI assistant.
 
-**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Flask · Machine Learning
-
-🔗 [Live Demo](https://cardioai-heart-prediction-ai-ml.onrender.com)
-
----
-
-### 🍽️ 4. Restaurant Web Application
-
-A responsive restaurant storefront featuring interactive menu components and an ordering interface.
-
-- Developed reusable UI components.
-- Created responsive layouts for mobile and desktop.
-- Improved user experience through interactive frontend elements.
-
-**Tech Stack:** React.js · JavaScript · CSS3 · Vercel
-
-🔗 [Live Demo](https://restuarant-three.vercel.app)
+- *Coco, the AI assistant:* powered by an LLM API and prompt engineering. It explains notes and code, improves documentation and generates READMEs.
+- *Architecture:* React (Vite) frontend talking to a Node.js/Express REST API, with data stored in MongoDB Atlas.
+- *My role:* I designed, built and deployed the whole project. I also tested and debugged the AI responses, frontend–backend connectivity and environment configuration.
+- *Tech:* React Vite Node.js Express.js MongoDB Atlas LLM API Render
 
 ---
 
-### 🎮 5. Interactive Web Game
+#### 🗓️ Smart Roster — Roster Management for Multi-Brand Operations
+[*Live Demo*](https://smart-roaster-full-stack-1.onrender.com/)
 
-A browser-based game built using HTML5 Canvas and JavaScript.
+A full-stack web application for teams that run work across several brands and processes and need clean monthly schedules.
 
-- Implemented player input using event listeners.
-- Managed real-time game state updates.
-- Created animations using game loops.
-
-**Tech Stack:** JavaScript · HTML5 Canvas · CSS · Vercel
-
-🔗 [Live Demo](https://game-three-rosy.vercel.app)
+- *What it does:* plan, generate, validate and manage monthly rosters across brands, processes and pods.
+- *Why it is useful:* coverage-aware conflict detection helps catch scheduling gaps and clashes before a roster is finalized.
+- *My role:* I built and deployed the application end to end.
+- *Tech:* Full-Stack Web App Render
 
 ---
 
-### 📝 6. Interactive Quiz Platform
+#### ❤️ CardioAI — Heart Disease Prediction App
+[*Live Demo*](https://cardioai-heart-prediction-ai-ml.onrender.com/)
 
-An interactive quiz application with automatic score evaluation and dynamic question navigation.
+A machine learning web app that predicts heart disease from 13 patient health parameters.
 
-- Implemented question navigation.
-- Added automatic score calculation.
-- Integrated real-time UI updates.
-
-**Tech Stack:** JavaScript · DOM · CSS3 · Vercel
-
-🔗 [Live Demo](https://quiz-zeta-ten-73.vercel.app)
+- *Model:* I prepared the patient data and trained the machine learning models in Jupyter Notebook.
+- *App:* a Flask web application with a simple form takes the patient values, runs them through the trained model and shows the prediction.
+- *My role:* data preparation, model training and testing, Flask app development and deployment.
+- *Tech:* Python Pandas NumPy Jupyter Flask Machine Learning Render
 
 ---
 
-## 💼 Professional Experience
+#### 🍽️ Restaurant Web App
+[*Live Demo*](https://restuarant-three.vercel.app/)
 
-### Full Stack Developer Intern | CodeSoar Technologies
-**January 2026 – June 2026**
+An interactive restaurant storefront with reusable menu components and a responsive ordering layout that works on mobile and desktop.
 
-- **FOA:** Worked on a Swiggy-style restaurant discovery and ordering platform with owner, admin and user roles, admin-approval onboarding and location-based discovery.
-- **Smart Roster:** Contributed to an employee scheduling and roster management system.
-- **CodeSoar ERP:** Worked on Authentication, Settings and Clients modules.
-- Implemented JWT authentication with rotating refresh tokens.
-- Applied Zod validation and role-based access control (RBAC).
+- *Tech:* React.js JavaScript CSS3 Vercel
 
-**Technologies:** Node.js · Express.js · TypeScript · Drizzle ORM · PostgreSQL · JWT · Zod
+---
 
-### Full Stack Developer Intern | Zigguratss Artwork LLP
-**December 2025 – April 2026**
+#### 🎮 Interactive Web Game
+[*Live Demo*](https://game-three-rosy.vercel.app/)
+
+A browser game built with HTML5 Canvas, using event listeners for player input, real-time state updates and animation loops.
+
+- *Tech:* JavaScript (ES6+) HTML5 Canvas CSS Vercel
+
+---
+
+#### 📝 Interactive Quiz Platform
+[*Live Demo*](https://quiz-zeta-ten-73.vercel.app/)
+
+A quiz app with automatic score evaluation, question navigation and real-time updates on the page.
+
+- *Tech:* JavaScript DOM CSS3 Vercel
+
+---
+### 💼 ~/experience
+
+*Full Stack Developer Intern | CodeSoar Technologies*  
+📅 Jan 2026 – Jun 2026
+
+- *Smart Roster:* Employee scheduling and roster management system.
+- *CodeSoar ERP:* Worked on Authentication, Settings & Clients modules.
+- *Tech Stack:* Node.js · Express.js · TypeScript · Drizzle ORM · PostgreSQL
+- *Security & Validation:* JWT with rotating refresh tokens · Zod validation · RBAC routes.
+
+---
+
+*Full Stack Developer Intern | Zigguratss Artwork LLP*  
+📅 Dec 2025 – Apr 2026
 
 - Developed frontend features for an art promotion and selling platform.
 - Built responsive and user-friendly interfaces.
-- Worked on frontend functionality and API integration.
-- Improved UI structure and responsiveness.
-
-**Technologies:** React.js · JavaScript · HTML5 · CSS3
+- *Tech Stack:* React.js · JavaScript · HTML · CSS
+- *Skills:* Frontend Development · API Integration · UI Optimization
 
 ---
 
-## 📜 Certifications
+### ~/certifications
 
-- Generative AI with AWS
-- Prompt Engineering with ChatGPT
-- Python Programming with Data Science
-- Introduction to Git and GitHub
-- Version Control — Meta
+- 📜 Generative AI with AWS
+- 📜 Prompt Engineering with ChatGPT
+- 📜 Python Programming with Data Science
+- 📜 Introduction to Git and GitHub
+- 📜 Version Control — Meta
 
 ---
 
-## 📊 GitHub Statistics
+### ~/contact — Let's build something
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tanisha366&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhardwajtanisha283@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanisha-bhardwaj-69350635a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-5B3FBF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-frontened-ten.vercel.app/)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanisha366&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=tanisha366&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, exploring new technologies, collaborating on projects and learning from the developer community.
-
-<p align="center">
-  <a href="https://github.com/tanisha366">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:bhardwajtanisha283@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's_Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<div align="center">
-
-### ✨ Building. Learning. Improving. Every Day.
-
-*Thanks for visiting my profile!*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:5B3FBF&height=100&section=footer" alt="footer" />
 
 </div>
