@@ -64,16 +64,68 @@ tools     → Git · GitHub · Render · Vercel · Debugging · Technical docume
 
 ---
 
-### `~/projects` — Things I've shipped
+### `~/projects` — Things I've built and shipped
 
-| Project | What it does | Stack | Link |
-|---|---|---|---|
-| 🤝 **CollabSphere** | Collaborative workspace with **Coco**, an LLM assistant that explains notes and code, improves docs and generates READMEs | React (Vite) · Node · Express · MongoDB · LLM API | [Live Demo](https://collabspher-full-stack-1.onrender.com) |
-| 🗓️ **Smart Roster** | Plan, generate, validate and manage monthly rosters across brands, processes and pods, with coverage-aware conflict detection | Full-Stack Web App | [Live Demo](https://smart-roaster-full-stack-1.onrender.com/) |
-| ❤️ **CardioAI** | Predicts heart disease from 13 patient parameters through a Flask form | Python · Flask · ML | [Live Demo](https://cardioai-heart-prediction-ai-ml.onrender.com/) |
-| 🍽️ **Restaurant App** | Storefront with reusable menu components and responsive ordering layouts | React · JavaScript · CSS3 | [Live Demo](https://restuarant-three.vercel.app/) |
-| 🎮 **Web Game** | Browser game with real-time state updates and animation loops | JavaScript · Canvas | [Live Demo](https://game-three-rosy.vercel.app/) |
-| 📝 **Quiz Platform** | Quiz app with automatic scoring and question navigation | JavaScript · DOM | [Live Demo](https://quiz-zeta-ten-73.vercel.app/) |
+#### 🤝 CollabSphere — AI-Powered Collaborative Workspace
+[**Live Demo**](https://collabspher-full-stack-1.onrender.com)
+
+A full-stack workspace where users manage their notes and code in one place and get help from a built-in AI assistant.
+
+- **Coco, the AI assistant:** powered by an LLM API and prompt engineering. It explains notes and code, improves documentation and generates READMEs.
+- **Architecture:** React (Vite) frontend talking to a Node.js/Express REST API, with data stored in MongoDB Atlas.
+- **My role:** I designed, built and deployed the whole project. I also tested and debugged the AI responses, frontend–backend connectivity and environment configuration.
+- **Tech:** `React` `Vite` `Node.js` `Express.js` `MongoDB Atlas` `LLM API` `Render`
+
+---
+
+#### 🗓️ Smart Roster — Roster Management for Multi-Brand Operations
+[**Live Demo**](https://smart-roaster-full-stack-1.onrender.com/)
+
+A full-stack web application for teams that run work across several brands and processes and need clean monthly schedules.
+
+- **What it does:** plan, generate, validate and manage monthly rosters across brands, processes and pods.
+- **Why it is useful:** coverage-aware conflict detection helps catch scheduling gaps and clashes before a roster is finalized.
+- **My role:** I built and deployed the application end to end.
+- **Tech:** `Full-Stack Web App` `Render`
+
+---
+
+#### ❤️ CardioAI — Heart Disease Prediction App
+[**Live Demo**](https://cardioai-heart-prediction-ai-ml.onrender.com/)
+
+A machine learning web app that predicts heart disease from 13 patient health parameters.
+
+- **Model:** I prepared the patient data and trained the machine learning models in Jupyter Notebook.
+- **App:** a Flask web application with a simple form takes the patient values, runs them through the trained model and shows the prediction.
+- **My role:** data preparation, model training and testing, Flask app development and deployment.
+- **Tech:** `Python` `Pandas` `NumPy` `Jupyter` `Flask` `Machine Learning` `Render`
+
+---
+
+#### 🍽️ Restaurant Web App
+[**Live Demo**](https://restuarant-three.vercel.app/)
+
+An interactive restaurant storefront with reusable menu components and a responsive ordering layout that works on mobile and desktop.
+
+- **Tech:** `React.js` `JavaScript` `CSS3` `Vercel`
+
+---
+
+#### 🎮 Interactive Web Game
+[**Live Demo**](https://game-three-rosy.vercel.app/)
+
+A browser game built with HTML5 Canvas, using event listeners for player input, real-time state updates and animation loops.
+
+- **Tech:** `JavaScript (ES6+)` `HTML5 Canvas` `CSS` `Vercel`
+
+---
+
+#### 📝 Interactive Quiz Platform
+[**Live Demo**](https://quiz-zeta-ten-73.vercel.app/)
+
+A quiz app with automatic score evaluation, question navigation and real-time updates on the page.
+
+- **Tech:** `JavaScript` `DOM` `CSS3` `Vercel`
 
 ---
 
@@ -97,17 +149,6 @@ IT Facilitator — Eternal University                        2024 – 2025
 - 📜 Python Programming with Data Science
 - 📜 Introduction to Git and GitHub
 - 📜 Version Control — Meta
-
----
-
-### `~/stats`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tanisha366&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanisha366&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
 
 ---
 
