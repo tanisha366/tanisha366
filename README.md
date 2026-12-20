@@ -9,7 +9,7 @@
 <br/>
 
 ![BCA CGPA](https://img.shields.io/badge/BCA%20CGPA-8.60%20%2F%2010-5B3FBF?style=flat-square)
-![Experience](https://img.shields.io/badge/Experience-1%20Internship-7C6CF2?style=flat-square)
+![Experience](https://img.shields.io/badge/Experience-2%20Internship-7C6CF2?style=flat-square)
 ![Live Projects](https://img.shields.io/badge/Live%20Projects-6-2ea44f?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square)
 
@@ -24,7 +24,7 @@ name        : Tanisha Bhardwaj
 role        : Full Stack Developer
 location    : Sirmaur, Himachal Pradesh, India 🇮🇳
 education   : BCA @ Eternal University (CGPA 8.60 / 10) — Expected June 2027
-experience  : Front-End Developer Intern @ Zigguratss Artwork LLP (Dec 2025 – Apr 2026)
+experience  : 2 Internships(1 year experience)
 focus       : Full-stack web apps · REST APIs · LLM integration · Cloud deployment
 currently   : Learning RAG, FAISS, LangChain, FastAPI, SQL and Docker
 looking_for : Full-time Full Stack / AI Developer role (immediate joiner)
